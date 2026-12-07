@@ -1,4 +1,3 @@
-
 <h1 align="center">Deney Araujo, PhD</h1>
 
 <p align="center">
@@ -6,46 +5,33 @@
 <em>Cofundador e responsável técnico da D2DNA | Criador do Medblast</em>
 </p>
 
-<p align="center">
-<img src="https://img.shields.io/badge/FastAPI-Backend-informational?style=flat-square&logo=fastapi&logoColor=white&color=0b5e59" />
-<img src="https://img.shields.io/badge/LLM-Aplicado-informational?style=flat-square&logo=openai&logoColor=white&color=7a32c2" />
-<img src="https://img.shields.io/badge/Docker-Deploy-informational?style=flat-square&logo=docker&logoColor=white&color=0db7ed" />
-<img src="https://img.shields.io/badge/PostgreSQL-DB-blue?style=flat-square&logo=postgresql&logoColor=white" />
-</p>
+## Sobre mim
 
----
+Doutor em Bioinformática, transformo dados brutos de saúde, demográficos e genômicos em inteligência epidemiológica, combinando engenharia de dados e IA generativa.
 
-## Sobre Mim
+Sou cofundador da **[D2DNA](https://github.com/D2DNA)**, healthtech que integra bases de dados clínicos e gerenciais com o SUS em tempo real para reduzir erros na imputação de dados. Antes, fui pesquisador e desenvolvedor no **ITpS**, atuando em vigilância epidemiológica.
 
-Doutor em Bioinformática, trabalho na fronteira entre dados de saúde, engenharia de software e IA generativa. Desenvolvo soluções que transformam dados brutos em inteligência epidemiológica, com foco em integração e visualização de grandes volumes de dados de saúde, demográficos e genômicos.
+## O que faço
 
-Fui pesquisador e desenvolvedor no **ITpS**, onde atuei com vigilância epidemiológica e integração de dados em larga escala. Hoje me dedico à **D2DNA**.
+- Record linkage e deduplicação com algoritmos fonéticos e o **Medblast**, nossa tecnologia proprietária
+- APIs assíncronas e microsserviços com **FastAPI**
+- Integração de **LLMs** para análise semântica e relatórios automatizados
+- Dashboards com **D3.js** e Pyvis: redes temporais e linhas do tempo clínicas
+- Infraestrutura com **Docker, K3s, Traefik, Redis e PostgreSQL**
+- Pesquisa atual: IA generativa na vigilância epidemiológica e modelos fonéticos híbridos para validação de identidade
 
-Minhas principais frentes:
-
-- Criação de APIs assíncronas com **FastAPI**
-- Deduplicação inteligente com algoritmos fonéticos
-- Tecnologia de Record Linkage proprietária: **Medblast**
-- Dashboards interativos com **D3.js**, Pyvis e redes temporais
-- Arquiteturas escaláveis com **Docker, Redis, PostgreSQL e K3s**
-- Integração de **LLMs para análise semântica e relatórios automatizados**
-
----
-
-## Destaques em Produção
+## Projetos
 
 | Projeto | Descrição | Status |
-|-------------|---------------------------------------------------------------------------|-------------|
-| `Sinapse` | Plataforma modular com LLMs e APIs para modelagem de dados em saúde | Em dev |
-| `Detecta` | Sistema de detecção de surtos em tempo real | Em dev |
-| `Medblast` | Tecnologia proprietária de Record Linkage usando DNA | Estável |
-| `Linha da Vida` | Visualização cronológica e interativa do histórico de pacientes | Implantado |
+|---|---|---|
+| `Medblast` | Tecnologia proprietária de record linkage usando DNA | Estável |
+| `Linha da Vida` | Histórico de pacientes em linha do tempo interativa | Implantado |
+| `Sinapse` | Plataforma modular com LLMs e APIs para modelagem de dados em saúde | Em desenvolvimento |
+| `Detecta` | Detecção de surtos em tempo real | Em desenvolvimento |
 
----
+## Stack
 
-## Stack Tecnológica
-
-<div align="center">
+<p align="center">
 <img src="https://img.shields.io/badge/-Python-2d2d2d?style=flat-square&logo=python" />
 <img src="https://img.shields.io/badge/-FastAPI-059587?style=flat-square&logo=fastapi" />
 <img src="https://img.shields.io/badge/-Flask-C25758?style=flat-square&logo=flask" />
@@ -53,48 +39,11 @@ Minhas principais frentes:
 <img src="https://img.shields.io/badge/-PostgreSQL-336791?style=flat-square&logo=postgresql" />
 <img src="https://img.shields.io/badge/-Redis-dc382d?style=flat-square&logo=redis" />
 <img src="https://img.shields.io/badge/-LLMs-2d2d2d?style=flat-square&logo=openai" />
-<img src="https://img.shields.io/badge/-Git-2d2d2d?style=flat-square&logo=git" />
-</div>
-
----
-
-## Explorando Atualmente
-
-- IA generativa aplicada à vigilância epidemiológica
-- Modelos fonéticos híbridos e validação de identidade
-- Record Linkage em big data
-- Dashboards temporais com redes de reincidência e linhas do tempo
-
----
-
-## Sobre a D2DNA
-
-<p align="center">
-<img src="https://avatars.githubusercontent.com/u/156236686?s=400&u=81fb930de058bdcd7dc2af8f3c02d6ce79ab7bad&v=4" height="150" alt="Logo D2DNA"/>
-</p>
-
-Sou cofundador e responsável técnico da **[D2DNA](https://github.com/D2DNA)**, uma healthtech que desenvolve soluções de inteligência para integração de diferentes bases de dados, análise de dados clínicos e gerenciais, e integração com o SUS em tempo real para evitar erros na imputação de dados.
-
-**Na D2DNA trabalhamos com:**
-
-- Algoritmos inteligentes de deduplicação e linkage
-- Visualização de históricos clínicos com redes e linhas do tempo
-- Medblast linkage e análise de DNA para saúde pública
-- Integração via microsserviços, APIs e dashboards com LLMs
-- Deploy moderno com load balancer Traefik, Docker, TLS com Cloudflare e K3s
-
-<p align="center">
-<a href="https://github.com/D2DNA">
-<img src="https://img.shields.io/badge/D2DNA-Org-2d2d2d?style=for-the-badge&logo=github&logoColor=white" />
-</a>
 </p>
 
 ---
 
 <p align="center">
-<a href="https://www.linkedin.com/in/deneyaraujo">
-<img src="https://img.shields.io/badge/LinkedIn-deneyaraujo-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
+<a href="https://github.com/D2DNA"><img src="https://img.shields.io/badge/D2DNA-Org-2d2d2d?style=for-the-badge&logo=github&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/deneyaraujo"><img src="https://img.shields.io/badge/LinkedIn-deneyaraujo-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 </p>
-
----
